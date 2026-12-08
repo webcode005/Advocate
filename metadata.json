@@ -1,0 +1,6 @@
+{
+  "name": "Chambers of Adv. Shivaam Sharma",
+  "description": "Mobile-responsive legal practice website for Advocate Shivaam Sharma featuring encrypted client intake forms, real-time consultation scheduling, and a secured chamber management portal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
